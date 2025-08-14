@@ -1,0 +1,10 @@
+<h2>Countries List</h2>
+
+<div *ngIf="loading">Loading countries...</div>
+<div *ngIf="error">{{ error }}</div>
+
+<ul>
+  <li *ngFor="let country of countries">
+    {{ country.name }} - Area: {{ country.area }} - Code2: {{ country.countryCode2 }}
+  </li>
+</ul>
